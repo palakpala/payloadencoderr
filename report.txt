@@ -1,0 +1,26 @@
+=== Payload Obfuscation Report ===
+
+Original Payload:
+virus
+
+Encoding Method Used: ROT13
+
+Encoded Payload:
+ivehf
+
+=== Obfuscated Outputs ===
+
+1. Random Insertion:
+ievWeHhpft
+
+2. Split & Join:
+'i'+'v'+'e'+'h'+'f'
+
+3. Escape Sequence:
+\x69\x76\x65\x68\x66
+
+=== Detection Results ===
+
+Random Insertion: BYPASSED
+Split & Join: BYPASSED
+Escape Sequence: BYPASSED

@@ -1,0 +1,4 @@
+this is malware
+virus detected here
+this is safe text
+malicious script execution
